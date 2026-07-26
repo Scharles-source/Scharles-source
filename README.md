@@ -35,7 +35,8 @@
 
 ### Screenshots & Preview
 1. Data: The core repository containing raw records, item master details, historical sales, and current inventory metrics
-![KPI Tracker](Screenshot%202026-07-22%20210711.png)
+
+<img width="1852" height="853" alt="Screenshot 2026-07-26 145425" src="https://github.com/user-attachments/assets/f924d425-046b-4308-ab0b-297ab2ae87e9" />
 
 ### 📫 Connect with Me
 
