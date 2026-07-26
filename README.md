@@ -35,7 +35,6 @@
 
 ### Screenshots & Preview
 
-![Dashboard Overview](Screenshot%202026-07-22%20210207.png)
 ![Demand Forecast Analytics](Screenshot%202026-07-22%20210247.png)
 ![KPI Tracker](Screenshot%202026-07-22%20210711.png)
 
